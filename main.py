@@ -49,6 +49,8 @@ def transform_data(transactions, customers, products, branches):
     products = products.copy()
     branches = branches.copy()
 
+    row_count_before = len(transactions)
+
     # Rapikan spasi pada kolom teks
     for df in [transactions, customers, products, branches]:
         text_columns = df.select_dtypes(include=["object"]).columns
@@ -105,6 +107,11 @@ def transform_data(transactions, customers, products, branches):
         integrated["transaction_datetime"].dt.to_period("M").astype("string")
     )
 
+    logger.info(
+        "Jumlah baris transaksi sebelum transformasi: %s | sesudah transformasi & integrasi: %s",
+        row_count_before,
+        len(integrated),
+    )
     logger.info("Integrasi selesai. Jumlah baris hasil: %s", len(integrated))
     return integrated
 
@@ -159,7 +166,7 @@ def load_integrated_data(df):
 
 @task(name="Create Sales Summaries")
 def create_summaries(df):
-    """Membuat ringkasan penjualan per kota, kategori, dan channel."""
+    """Membuat ringkasan penjualan per kota, kategori, channel, bulan, dan metode pembayaran."""
     logger = get_run_logger()
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -209,7 +216,37 @@ def create_summaries(df):
         index=False, encoding="utf-8-sig"
     )
 
-    logger.info("Tiga file ringkasan berhasil dibuat.")
+    # Ringkasan berdasarkan bulan transaksi
+    by_month = (
+        df.groupby("transaction_month", dropna=False)
+        .agg(
+            transaction_count=("transaction_id", "count"),
+            sales_total=("total_amount", "sum")
+        )
+        .reset_index()
+        .sort_values("transaction_month", ascending=True)
+    )
+    by_month.to_csv(
+        OUTPUT_DIR / "summary_by_month.csv",
+        index=False, encoding="utf-8-sig"
+    )
+
+    # Ringkasan berdasarkan metode pembayaran
+    by_payment = (
+        df.groupby("payment_method", dropna=False)
+        .agg(
+            transaction_count=("transaction_id", "count"),
+            sales_total=("total_amount", "sum")
+        )
+        .reset_index()
+        .sort_values("sales_total", ascending=False)
+    )
+    by_payment.to_csv(
+        OUTPUT_DIR / "summary_by_payment_method.csv",
+        index=False, encoding="utf-8-sig"
+    )
+
+    logger.info("File ringkasan berhasil dibuat.")
     print("\nRingkasan penjualan per kota:")
     print(by_city.to_string(index=False))
     return True
