@@ -1,0 +1,31 @@
+﻿product_id,product_name,category,brand,unit_price,supplier,stock_status
+P001,Laptop Pro 14,Electronics,TechNova,14500000,CV Digital Nusantara,Available
+P002,Laptop Air 13,Electronics,TechNova,11200000,CV Digital Nusantara,Available
+P003,Smartphone X5,Electronics,Orbite,6200000,CV Digital Nusantara,Available
+P004,Smartphone Lite,Electronics,Orbite,3200000,PT Mitra Distribusi,Available
+P005,Tablet Study 10,Electronics,Tabula,4100000,CV Digital Nusantara,Available
+P006,Monitor 27 inch,Electronics,ViewMax,2850000,CV Digital Nusantara,Available
+P007,Mechanical Keyboard,Accessories,KeyCraft,850000,PT Sumber Niaga,Available
+P008,Wireless Mouse,Accessories,ClickPro,275000,PT Sumber Niaga,Available
+P009,USB-C Hub,Accessories,Connectix,425000,CV Digital Nusantara,Available
+P010,Headset Pro,Accessories,SonicWave,975000,PT Sumber Niaga,Available
+P011,Smartwatch Active,Wearables,Pulse,1850000,PT Mitra Distribusi,Available
+P012,Fitness Band,Wearables,Pulse,650000,CV Digital Nusantara,Limited
+P013,Running Shoes,Fashion,Stride,780000,PT Sumber Niaga,Available
+P014,Backpack Urban,Fashion,CarryOn,450000,UD Berkah Retail,Limited
+P015,Jacket Outdoor,Fashion,NorthPeak,690000,PT Mitra Distribusi,Available
+P016,Coffee Maker,Home Living,BrewLab,1250000,UD Berkah Retail,Available
+P017,Air Fryer,Home Living,KitchenPro,1650000,PT Sumber Niaga,Available
+P018,Blender Digital,Home Living,KitchenPro,725000,UD Berkah Retail,Available
+P019,Desk Lamp LED,Home Living,BrightHome,285000,PT Sumber Niaga,Limited
+P020,Office Chair,Furniture,ErgoSeat,2150000,UD Berkah Retail,Limited
+P021,Standing Desk,Furniture,ErgoSeat,4250000,PT Sumber Niaga,Limited
+P022,Bookshelf Mini,Furniture,WoodWorks,950000,UD Berkah Retail,Available
+P023,Water Bottle Steel,Lifestyle,Hydra,185000,PT Sumber Niaga,Available
+P024,Travel Mug,Lifestyle,Hydra,145000,CV Digital Nusantara,Available
+P025,Sunscreen SPF50,Beauty,GlowCare,125000,CV Digital Nusantara,Available
+P026,Skincare Set,Beauty,GlowCare,385000,PT Mitra Distribusi,Limited
+P027,Protein Shaker,Sports,FitGear,95000,PT Mitra Distribusi,Limited
+P028,Yoga Mat,Sports,FitGear,225000,UD Berkah Retail,Available
+P029,Novel Bestseller,Books,BacaYuk,110000,PT Sumber Niaga,Available
+P030,Notebook Premium,Stationery,Paperie,45000,UD Berkah Retail,Limited

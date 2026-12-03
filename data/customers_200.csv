@@ -1,0 +1,201 @@
+﻿customer_id,customer_name,gender,age,city,province,customer_segment,registration_date,email
+C0001,Dewi Pratama,P,33,Bekasi,Jawa Barat,Regular,2026-02-17,dewipratama1@example.com
+C0002,Zahra Hidayat,L,55,Bandung,Jawa Barat,Regular,2022-03-03,zahrahidayat2@example.com
+C0003,Gilang Permata,L,53,Bandung,Jawa Barat,Regular,2025-08-23,gilangpermata3@example.com
+C0004,Sari Firmansyah,L,46,Malang,Jawa Timur,Silver,2026-07-16,sarifirmansyah4@example.com
+C0005,Dimas Puspita,L,62,Jakarta,DKI Jakarta,Regular,2023-07-24,dimaspuspita5@example.com
+C0006,Gilang Puspita,P,24,Surabaya,Jawa Timur,Regular,2022-07-18,gilangpuspita6@example.com
+C0007,Lina Anggraini,P,20,Medan,Sumatera Utara,Silver,2025-01-03,linaanggraini7@example.com
+C0008,Made Saputra,P,58,Bandung,Jawa Barat,Silver,2024-01-11,madesaputra8@example.com
+C0009,Gilang Hidayat,L,20,Tangerang,Banten,Silver,2026-05-03,gilanghidayat9@example.com
+C0010,Citra Maulana,L,24,Yogyakarta,DI Yogyakarta,Regular,2024-07-17,citramaulana10@example.com
+C0011,Lina Wijaya,P,40,Bekasi,Jawa Barat,Regular,2023-07-01,linawijaya11@example.com
+C0012,Zahra Setiawan,L,56,Malang,Jawa Timur,Silver,2024-12-29,zahrasetiawan12@example.com
+C0013,Hana Wijaya,P,42,Malang,Jawa Timur,Regular,2025-08-03,hanawijaya13@example.com
+C0014,Sari Permata,P,21,Malang,Jawa Timur,Regular,2022-03-07,saripermata14@example.com
+C0015,Made Santoso,L,31,Medan,Sumatera Utara,Gold,2025-03-07,madesantoso15@example.com
+C0016,Kartika Permata,P,43,Malang,Jawa Timur,Gold,2025-08-09,kartikapermata16@example.com
+C0017,Eko Santoso,L,33,Denpasar,Bali,Silver,2025-01-08,ekosantoso17@example.com
+C0018,Bella Anggraini,P,55,Yogyakarta,DI Yogyakarta,Regular,2023-03-26,bellaanggraini18@example.com
+C0019,Rizky Kusuma,L,21,Surabaya,Jawa Timur,Gold,2022-11-10,rizkykusuma19@example.com
+C0020,Fitri Puspita,P,56,Bekasi,Jawa Barat,Regular,2024-02-21,fitripuspita20@example.com
+C0021,Oki Ramadhan,P,53,Tangerang,Banten,Gold,2022-01-24,okiramadhan21@example.com
+C0022,Bella Saputra,P,59,Bekasi,Jawa Barat,Regular,2023-08-25,bellasaputra22@example.com
+C0023,Fitri Kusuma,L,64,Makassar,Sulawesi Selatan,Gold,2023-06-24,fitrikusuma23@example.com
+C0024,Dimas Wijaya,L,58,Palembang,Sumatera Selatan,Regular,2025-08-01,dimaswijaya24@example.com
+C0025,Wulan Permata,L,41,Palembang,Sumatera Selatan,Gold,2025-01-09,wulanpermata25@example.com
+C0026,Andi Anggraini,P,49,Palembang,Sumatera Selatan,Regular,2024-01-14,andianggraini26@example.com
+C0027,Hana Pratama,L,54,Yogyakarta,DI Yogyakarta,Platinum,2022-06-25,hanapratama27@example.com
+C0028,Putri Maulana,L,52,Malang,Jawa Timur,Gold,2022-09-20,putrimaulana28@example.com
+C0029,Putri Ramadhan,L,34,Bekasi,Jawa Barat,Silver,2025-05-27,putriramadhan29@example.com
+C0030,Gilang Nugroho,L,63,Makassar,Sulawesi Selatan,Regular,2025-10-07,gilangnugroho30@example.com
+C0031,Lina Kusuma,P,25,Bekasi,Jawa Barat,Regular,2022-05-12,linakusuma31@example.com
+C0032,Andi Anggraini,L,55,Medan,Sumatera Utara,Regular,2022-05-26,andianggraini32@example.com
+C0033,Yoga Pratama,L,22,Malang,Jawa Timur,Gold,2023-11-08,yogapratama33@example.com
+C0034,Rizky Permata,P,60,Bandung,Jawa Barat,Regular,2025-01-09,rizkypermata34@example.com
+C0035,Bella Nugroho,P,33,Surabaya,Jawa Timur,Gold,2026-07-12,bellanugroho35@example.com
+C0036,Gilang Saputra,L,60,Makassar,Sulawesi Selatan,Regular,2024-05-17,gilangsaputra36@example.com
+C0037,Oki Maulana,L,61,Makassar,Sulawesi Selatan,Silver,2025-08-16,okimaulana37@example.com
+C0038,Budi Firmansyah,P,24,Bandung,Jawa Barat,Regular,2023-01-25,budifirmansyah38@example.com
+C0039,Oki Wijaya,P,29,Palembang,Sumatera Selatan,Regular,2023-05-27,okiwijaya39@example.com
+C0040,Oki Puspita,L,21,Bandung,Jawa Barat,Silver,2025-01-12,okipuspita40@example.com
+C0041,Citra Nugroho,L,28,Jakarta,DKI Jakarta,Regular,2024-09-12,citranugroho41@example.com
+C0042,Made Nugroho,L,28,Semarang,Jawa Tengah,Regular,2024-03-10,madenugroho42@example.com
+C0043,Oki Santoso,P,62,Yogyakarta,DI Yogyakarta,Platinum,2026-05-24,okisantoso43@example.com
+C0044,Zahra Hidayat,P,27,Palembang,Sumatera Selatan,Regular,2023-03-22,zahrahidayat44@example.com
+C0045,Tono Hidayat,L,65,Jakarta,DKI Jakarta,Regular,2022-04-13,tonohidayat45@example.com
+C0046,Putri Ramadhan,L,21,Tangerang,Banten,Platinum,2022-06-14,putriramadhan46@example.com
+C0047,Citra Anggraini,L,61,Surabaya,Jawa Timur,Gold,2024-04-06,citraanggraini47@example.com
+C0048,Tono Permata,L,57,Bandung,Jawa Barat,Regular,2025-09-08,tonopermata48@example.com
+C0049,Tono Ramadhan,P,34,Tangerang,Banten,Regular,2026-01-06,tonoramadhan49@example.com
+C0050,Hana Santoso,P,26,Medan,Sumatera Utara,Silver,2023-09-07,hanasantoso50@example.com
+C0051,Kartika Nugroho,L,18,Denpasar,Bali,Regular,2025-02-27,kartikanugroho51@example.com
+C0052,Citra Ramadhan,L,50,Bandung,Jawa Barat,Regular,2023-12-16,citraramadhan52@example.com
+C0053,Hana Lestari,P,28,Bandung,Jawa Barat,Regular,2025-01-17,hanalestari53@example.com
+C0054,Joko Anggraini,L,60,Malang,Jawa Timur,Gold,2023-09-06,jokoanggraini54@example.com
+C0055,Dewi Nugroho,L,34,Bekasi,Jawa Barat,Regular,2022-08-08,dewinugroho55@example.com
+C0056,Sari Wijaya,P,36,Malang,Jawa Timur,Silver,2026-01-09,sariwijaya56@example.com
+C0057,Gilang Setiawan,P,50,Medan,Sumatera Utara,Regular,2022-04-15,gilangsetiawan57@example.com
+C0058,Yoga Firmansyah,P,20,Bandung,Jawa Barat,Regular,2026-04-29,yogafirmansyah58@example.com
+C0059,Yoga Santoso,L,65,Surabaya,Jawa Timur,Regular,2025-12-16,yogasantoso59@example.com
+C0060,Sari Pratama,L,22,Makassar,Sulawesi Selatan,Platinum,2025-11-16,saripratama60@example.com
+C0061,Sari Pratama,P,55,Surabaya,Jawa Timur,Silver,2024-05-30,saripratama61@example.com
+C0062,Budi Santoso,P,20,Surabaya,Jawa Timur,Gold,2023-03-07,budisantoso62@example.com
+C0063,Hana Setiawan,L,40,Bekasi,Jawa Barat,Gold,2024-04-12,hanasetiawan63@example.com
+C0064,Bella Wijaya,L,28,Tangerang,Banten,Platinum,2026-07-19,bellawijaya64@example.com
+C0065,Nadia Pratama,L,65,Surabaya,Jawa Timur,Gold,2026-05-22,nadiapratama65@example.com
+C0066,Zahra Maulana,L,35,Makassar,Sulawesi Selatan,Regular,2025-12-07,zahramaulana66@example.com
+C0067,Made Maulana,L,48,Bandung,Jawa Barat,Regular,2026-07-31,mademaulana67@example.com
+C0068,Lina Santoso,L,32,Denpasar,Bali,Regular,2023-01-31,linasantoso68@example.com
+C0069,Kartika Santoso,L,35,Makassar,Sulawesi Selatan,Regular,2024-11-09,kartikasantoso69@example.com
+C0070,Zahra Maulana,P,19,Makassar,Sulawesi Selatan,Regular,2023-06-19,zahramaulana70@example.com
+C0071,Tono Santoso,L,24,Surabaya,Jawa Timur,Silver,2023-12-09,tonosantoso71@example.com
+C0072,Kartika Firmansyah,L,42,Malang,Jawa Timur,Gold,2023-01-25,kartikafirmansyah72@example.com
+C0073,Budi Hidayat,P,18,Yogyakarta,DI Yogyakarta,Silver,2026-07-10,budihidayat73@example.com
+C0074,Zahra Hidayat,L,41,Palembang,Sumatera Selatan,Regular,2025-09-22,zahrahidayat74@example.com
+C0075,Wulan Lestari,L,64,Medan,Sumatera Utara,Gold,2024-11-04,wulanlestari75@example.com
+C0076,Zahra Firmansyah,P,43,Yogyakarta,DI Yogyakarta,Silver,2025-02-09,zahrafirmansyah76@example.com
+C0077,Gilang Firmansyah,P,61,Surabaya,Jawa Timur,Silver,2022-12-23,gilangfirmansyah77@example.com
+C0078,Tono Santoso,P,53,Tangerang,Banten,Gold,2023-09-15,tonosantoso78@example.com
+C0079,Gilang Firmansyah,P,47,Yogyakarta,DI Yogyakarta,Regular,2025-10-15,gilangfirmansyah79@example.com
+C0080,Rizky Kusuma,L,60,Semarang,Jawa Tengah,Regular,2024-11-21,rizkykusuma80@example.com
+C0081,Yoga Anggraini,P,23,Bekasi,Jawa Barat,Gold,2026-03-19,yogaanggraini81@example.com
+C0082,Zahra Santoso,L,30,Semarang,Jawa Tengah,Regular,2022-04-05,zahrasantoso82@example.com
+C0083,Putri Anggraini,L,47,Semarang,Jawa Tengah,Regular,2025-07-13,putrianggraini83@example.com
+C0084,Gilang Hidayat,P,49,Tangerang,Banten,Regular,2022-10-30,gilanghidayat84@example.com
+C0085,Agus Pratama,L,45,Bekasi,Jawa Barat,Regular,2026-07-05,aguspratama85@example.com
+C0086,Rizky Kusuma,L,53,Malang,Jawa Timur,Regular,2022-09-06,rizkykusuma86@example.com
+C0087,Eko Puspita,P,60,Denpasar,Bali,Silver,2025-02-18,ekopuspita87@example.com
+C0088,Kartika Puspita,P,57,Tangerang,Banten,Gold,2024-10-30,kartikapuspita88@example.com
+C0089,Sari Kusuma,L,65,Makassar,Sulawesi Selatan,Gold,2024-07-10,sarikusuma89@example.com
+C0090,Dimas Permata,P,51,Yogyakarta,DI Yogyakarta,Regular,2023-05-05,dimaspermata90@example.com
+C0091,Oki Saputra,P,33,Yogyakarta,DI Yogyakarta,Regular,2023-10-17,okisaputra91@example.com
+C0092,Citra Wijaya,L,32,Palembang,Sumatera Selatan,Regular,2022-11-09,citrawijaya92@example.com
+C0093,Gilang Saputra,P,44,Malang,Jawa Timur,Regular,2024-08-12,gilangsaputra93@example.com
+C0094,Budi Permata,P,42,Makassar,Sulawesi Selatan,Gold,2025-04-11,budipermata94@example.com
+C0095,Andi Maulana,P,48,Malang,Jawa Timur,Regular,2023-12-22,andimaulana95@example.com
+C0096,Dimas Firmansyah,P,52,Yogyakarta,DI Yogyakarta,Silver,2025-01-23,dimasfirmansyah96@example.com
+C0097,Hana Kusuma,L,35,Tangerang,Banten,Regular,2022-03-01,hanakusuma97@example.com
+C0098,Kartika Setiawan,P,64,Makassar,Sulawesi Selatan,Regular,2024-08-15,kartikasetiawan98@example.com
+C0099,Wulan Ramadhan,L,43,Surabaya,Jawa Timur,Silver,2025-09-19,wulanramadhan99@example.com
+C0100,Citra Setiawan,P,26,Jakarta,DKI Jakarta,Gold,2023-01-08,citrasetiawan100@example.com
+C0101,Indra Firmansyah,P,31,Jakarta,DKI Jakarta,Regular,2023-11-23,indrafirmansyah101@example.com
+C0102,Indra Puspita,P,34,Makassar,Sulawesi Selatan,Gold,2024-08-21,indrapuspita102@example.com
+C0103,Bella Ramadhan,L,40,Jakarta,DKI Jakarta,Regular,2022-05-21,bellaramadhan103@example.com
+C0104,Budi Puspita,L,33,Bekasi,Jawa Barat,Regular,2022-02-11,budipuspita104@example.com
+C0105,Eko Permata,L,48,Tangerang,Banten,Silver,2025-03-01,ekopermata105@example.com
+C0106,Oki Hidayat,P,41,Semarang,Jawa Tengah,Regular,2025-05-28,okihidayat106@example.com
+C0107,Agus Saputra,L,37,Malang,Jawa Timur,Regular,2022-02-22,agussaputra107@example.com
+C0108,Tono Setiawan,P,43,Yogyakarta,DI Yogyakarta,Platinum,2023-02-11,tonosetiawan108@example.com
+C0109,Tono Hidayat,L,24,Bandung,Jawa Barat,Silver,2023-09-10,tonohidayat109@example.com
+C0110,Wulan Puspita,L,54,Bekasi,Jawa Barat,Gold,2023-12-13,wulanpuspita110@example.com
+C0111,Nadia Setiawan,P,22,Palembang,Sumatera Selatan,Silver,2023-11-30,nadiasetiawan111@example.com
+C0112,Nadia Maulana,P,24,Jakarta,DKI Jakarta,Regular,2024-01-12,nadiamaulana112@example.com
+C0113,Oki Hidayat,L,45,Bekasi,Jawa Barat,Regular,2024-12-04,okihidayat113@example.com
+C0114,Indra Anggraini,P,47,Bekasi,Jawa Barat,Regular,2026-02-06,indraanggraini114@example.com
+C0115,Indra Lestari,L,23,Tangerang,Banten,Regular,2024-07-12,indralestari115@example.com
+C0116,Dimas Kusuma,P,39,Semarang,Jawa Tengah,Regular,2023-10-28,dimaskusuma116@example.com
+C0117,Putri Permata,P,34,Surabaya,Jawa Timur,Regular,2025-05-05,putripermata117@example.com
+C0118,Indra Ramadhan,L,51,Malang,Jawa Timur,Platinum,2022-06-25,indraramadhan118@example.com
+C0119,Bella Firmansyah,P,53,Semarang,Jawa Tengah,Gold,2025-11-15,bellafirmansyah119@example.com
+C0120,Yoga Hidayat,P,46,Denpasar,Bali,Gold,2022-07-10,yogahidayat120@example.com
+C0121,Hana Firmansyah,L,37,Yogyakarta,DI Yogyakarta,Silver,2024-01-26,hanafirmansyah121@example.com
+C0122,Sari Ramadhan,P,45,Denpasar,Bali,Platinum,2025-02-01,sariramadhan122@example.com
+C0123,Lina Hidayat,P,35,Medan,Sumatera Utara,Regular,2023-04-18,linahidayat123@example.com
+C0124,Bella Permata,P,25,Bandung,Jawa Barat,Silver,2026-04-10,bellapermata124@example.com
+C0125,Fitri Permata,L,65,Malang,Jawa Timur,Regular,2026-01-23,fitripermata125@example.com
+C0126,Dimas Ramadhan,P,24,Tangerang,Banten,Gold,2023-08-30,dimasramadhan126@example.com
+C0127,Lina Wijaya,P,18,Semarang,Jawa Tengah,Silver,2022-09-17,linawijaya127@example.com
+C0128,Budi Pratama,P,62,Yogyakarta,DI Yogyakarta,Platinum,2025-07-30,budipratama128@example.com
+C0129,Dewi Maulana,L,54,Denpasar,Bali,Regular,2024-09-07,dewimaulana129@example.com
+C0130,Kartika Wijaya,L,34,Denpasar,Bali,Platinum,2024-09-05,kartikawijaya130@example.com
+C0131,Citra Firmansyah,P,22,Bandung,Jawa Barat,Silver,2025-11-06,citrafirmansyah131@example.com
+C0132,Eko Wijaya,P,23,Jakarta,DKI Jakarta,Platinum,2022-08-31,ekowijaya132@example.com
+C0133,Dimas Firmansyah,L,51,Palembang,Sumatera Selatan,Regular,2024-06-25,dimasfirmansyah133@example.com
+C0134,Tono Firmansyah,P,54,Yogyakarta,DI Yogyakarta,Silver,2025-06-02,tonofirmansyah134@example.com
+C0135,Dewi Puspita,L,58,Malang,Jawa Timur,Regular,2025-09-14,dewipuspita135@example.com
+C0136,Fitri Permata,L,53,Bandung,Jawa Barat,Regular,2022-01-06,fitripermata136@example.com
+C0137,Oki Hidayat,P,36,Makassar,Sulawesi Selatan,Regular,2023-08-14,okihidayat137@example.com
+C0138,Joko Hidayat,P,22,Malang,Jawa Timur,Silver,2023-06-26,jokohidayat138@example.com
+C0139,Tono Setiawan,L,45,Bekasi,Jawa Barat,Regular,2023-04-06,tonosetiawan139@example.com
+C0140,Eko Nugroho,P,27,Bekasi,Jawa Barat,Regular,2022-12-06,ekonugroho140@example.com
+C0141,Wulan Hidayat,P,46,Yogyakarta,DI Yogyakarta,Regular,2025-11-11,wulanhidayat141@example.com
+C0142,Agus Firmansyah,P,50,Yogyakarta,DI Yogyakarta,Silver,2024-06-15,agusfirmansyah142@example.com
+C0143,Wulan Pratama,P,65,Bandung,Jawa Barat,Regular,2023-05-28,wulanpratama143@example.com
+C0144,Citra Permata,L,61,Jakarta,DKI Jakarta,Gold,2025-03-26,citrapermata144@example.com
+C0145,Dimas Puspita,L,48,Jakarta,DKI Jakarta,Silver,2024-06-24,dimaspuspita145@example.com
+C0146,Fitri Anggraini,P,58,Yogyakarta,DI Yogyakarta,Gold,2022-07-06,fitrianggraini146@example.com
+C0147,Lina Firmansyah,P,38,Denpasar,Bali,Silver,2022-11-26,linafirmansyah147@example.com
+C0148,Nadia Hidayat,P,36,Medan,Sumatera Utara,Silver,2024-03-31,nadiahidayat148@example.com
+C0149,Budi Kusuma,L,38,Palembang,Sumatera Selatan,Regular,2022-08-26,budikusuma149@example.com
+C0150,Rizky Maulana,L,60,Makassar,Sulawesi Selatan,Gold,2024-08-04,rizkymaulana150@example.com
+C0151,Budi Permata,P,57,Makassar,Sulawesi Selatan,Gold,2025-07-04,budipermata151@example.com
+C0152,Dimas Pratama,L,35,Denpasar,Bali,Silver,2023-08-13,dimaspratama152@example.com
+C0153,Agus Kusuma,L,19,Denpasar,Bali,Platinum,2025-05-31,aguskusuma153@example.com
+C0154,Agus Wijaya,P,53,Semarang,Jawa Tengah,Regular,2024-04-15,aguswijaya154@example.com
+C0155,Hana Maulana,L,47,Bandung,Jawa Barat,Platinum,2025-08-19,hanamaulana155@example.com
+C0156,Putri Nugroho,P,50,Surabaya,Jawa Timur,Silver,2024-04-30,putrinugroho156@example.com
+C0157,Putri Permata,P,53,Denpasar,Bali,Regular,2023-01-26,putripermata157@example.com
+C0158,Rizky Hidayat,L,22,Tangerang,Banten,Regular,2026-06-06,rizkyhidayat158@example.com
+C0159,Kartika Nugroho,P,18,Makassar,Sulawesi Selatan,Regular,2023-09-04,kartikanugroho159@example.com
+C0160,Tono Setiawan,P,27,Tangerang,Banten,Regular,2024-09-18,tonosetiawan160@example.com
+C0161,Kartika Ramadhan,P,47,Medan,Sumatera Utara,Platinum,2023-01-22,kartikaramadhan161@example.com
+C0162,Hana Anggraini,P,32,Malang,Jawa Timur,Gold,2024-04-21,hanaanggraini162@example.com
+C0163,Kartika Hidayat,P,63,Jakarta,DKI Jakarta,Gold,2024-02-20,kartikahidayat163@example.com
+C0164,Zahra Puspita,L,49,Makassar,Sulawesi Selatan,Platinum,2022-09-16,zahrapuspita164@example.com
+C0165,Tono Lestari,L,46,Palembang,Sumatera Selatan,Regular,2024-07-24,tonolestari165@example.com
+C0166,Bella Wijaya,P,59,Jakarta,DKI Jakarta,Platinum,2022-06-03,bellawijaya166@example.com
+C0167,Indra Lestari,P,59,Denpasar,Bali,Regular,2023-11-04,indralestari167@example.com
+C0168,Sari Firmansyah,P,58,Bekasi,Jawa Barat,Silver,2026-04-05,sarifirmansyah168@example.com
+C0169,Sari Pratama,L,33,Denpasar,Bali,Silver,2023-08-12,saripratama169@example.com
+C0170,Bella Saputra,P,24,Semarang,Jawa Tengah,Gold,2025-12-12,bellasaputra170@example.com
+C0171,Oki Wijaya,P,19,Bandung,Jawa Barat,Regular,2026-06-19,okiwijaya171@example.com
+C0172,Joko Lestari,P,45,Jakarta,DKI Jakarta,Regular,2024-12-23,jokolestari172@example.com
+C0173,Tono Setiawan,L,28,Makassar,Sulawesi Selatan,Regular,2025-06-02,tonosetiawan173@example.com
+C0174,Wulan Setiawan,L,49,Makassar,Sulawesi Selatan,Gold,2022-10-21,wulansetiawan174@example.com
+C0175,Oki Setiawan,P,47,Semarang,Jawa Tengah,Regular,2022-01-20,okisetiawan175@example.com
+C0176,Joko Setiawan,L,22,Denpasar,Bali,Regular,2023-12-09,jokosetiawan176@example.com
+C0177,Joko Setiawan,P,62,Tangerang,Banten,Regular,2023-09-11,jokosetiawan177@example.com
+C0178,Made Maulana,P,24,Semarang,Jawa Tengah,Regular,2025-03-17,mademaulana178@example.com
+C0179,Tono Santoso,P,19,Medan,Sumatera Utara,Platinum,2025-09-10,tonosantoso179@example.com
+C0180,Indra Pratama,L,56,Makassar,Sulawesi Selatan,Silver,2023-08-10,indrapratama180@example.com
+C0181,Wulan Puspita,P,32,Semarang,Jawa Tengah,Silver,2025-06-25,wulanpuspita181@example.com
+C0182,Zahra Puspita,L,58,Yogyakarta,DI Yogyakarta,Regular,2025-07-09,zahrapuspita182@example.com
+C0183,Budi Santoso,P,20,Bekasi,Jawa Barat,Silver,2026-02-08,budisantoso183@example.com
+C0184,Citra Nugroho,P,38,Surabaya,Jawa Timur,Silver,2022-12-26,citranugroho184@example.com
+C0185,Eko Puspita,P,51,Semarang,Jawa Tengah,Silver,2023-07-13,ekopuspita185@example.com
+C0186,Indra Nugroho,P,36,Surabaya,Jawa Timur,Silver,2023-11-25,indranugroho186@example.com
+C0187,Oki Saputra,L,32,Bandung,Jawa Barat,Gold,2026-01-23,okisaputra187@example.com
+C0188,Made Maulana,P,23,Bekasi,Jawa Barat,Gold,2022-01-29,mademaulana188@example.com
+C0189,Sari Saputra,P,41,Yogyakarta,DI Yogyakarta,Silver,2025-10-08,sarisaputra189@example.com
+C0190,Tono Firmansyah,P,24,Yogyakarta,DI Yogyakarta,Silver,2024-08-23,tonofirmansyah190@example.com
+C0191,Wulan Nugroho,P,57,Jakarta,DKI Jakarta,Regular,2022-05-10,wulannugroho191@example.com
+C0192,Oki Nugroho,P,59,Bekasi,Jawa Barat,Regular,2022-10-14,okinugroho192@example.com
+C0193,Budi Santoso,P,25,Jakarta,DKI Jakarta,Regular,2025-01-05,budisantoso193@example.com
+C0194,Made Kusuma,P,60,Surabaya,Jawa Timur,Platinum,2025-11-27,madekusuma194@example.com
+C0195,Nadia Anggraini,L,44,Palembang,Sumatera Selatan,Silver,2024-09-29,nadiaanggraini195@example.com
+C0196,Nadia Santoso,L,62,Tangerang,Banten,Regular,2024-06-27,nadiasantoso196@example.com
+C0197,Hana Maulana,P,24,Denpasar,Bali,Platinum,2024-01-23,hanamaulana197@example.com
+C0198,Yoga Lestari,L,43,Palembang,Sumatera Selatan,Regular,2022-09-08,yogalestari198@example.com
+C0199,Citra Setiawan,L,59,Denpasar,Bali,Silver,2022-02-13,citrasetiawan199@example.com
+C0200,Kartika Permata,L,54,Jakarta,DKI Jakarta,Regular,2026-08-27,kartikapermata200@example.com

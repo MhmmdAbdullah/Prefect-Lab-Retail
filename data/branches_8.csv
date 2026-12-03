@@ -1,0 +1,9 @@
+﻿branch_id,branch_name,city,province,branch_type,manager
+BR001,Jakarta Central,Jakarta,DKI Jakarta,Flagship,Hana Firmansyah
+BR002,Bandung Dago,Bandung,Jawa Barat,Mall,Kartika Maulana
+BR003,Surabaya West,Surabaya,Jawa Timur,Mall,Oki Firmansyah
+BR004,Semarang City,Semarang,Jawa Tengah,City Store,Nadia Hidayat
+BR005,Yogyakarta Malioboro,Yogyakarta,DI Yogyakarta,Tourism Store,Dewi Lestari
+BR006,Medan Plaza,Medan,Sumatera Utara,Mall,Nadia Lestari
+BR007,Makassar Point,Makassar,Sulawesi Selatan,City Store,Zahra Santoso
+BR008,Denpasar Sunset,Denpasar,Bali,Tourism Store,Lina Wijaya
